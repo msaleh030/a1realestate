@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(/usr/local/bin/npm install:*)",
+      "Bash(command -v node)",
+      "Read(//Users/m.saleh/**)",
+      "Bash(echo $PATH)",
+      "Bash(ls /usr/bin/node*)",
+      "Read(//Applications/**)",
+      "Bash(TaskOutput b675gn0ne:*)",
+      "Bash(find /Users/m.saleh -name npm -not -path */node_modules/*)",
+      "Bash(/Users/m.saleh/Library/Caches/ms-playwright-go/1.50.1/node --version)",
+      "Bash(zsh -l -c \"which node && which npm && node --version && npm --version\")",
+      "Bash(brew --prefix node)",
+      "Bash(nvm which:*)",
+      "Bash(fnm which:*)",
+      "Bash(volta which:*)",
+      "Bash(asdf which:*)",
+      "Bash(sw_vers)",
+      "Bash(curl -fsSL https://nodejs.org/dist/v22.14.0/node-v22.14.0-darwin-arm64.tar.gz -o /tmp/node22.tar.gz)",
+      "Bash(tar -xzf /tmp/node22.tar.gz -C /tmp/)",
+      "Read(//tmp/node-v22.14.0-darwin-arm64/**)",
+      "Bash(export PATH=\"/tmp/node-v22.14.0-darwin-arm64/bin:$PATH\")",
+      "Bash(npm --version)",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(chmod +x /Users/m.saleh/Desktop/a1realestate/.claude/start-dev.sh)",
+      "Bash(git init:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}

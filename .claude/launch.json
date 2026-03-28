@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "Next.js Dev Server",
+      "runtimeExecutable": "/tmp/node-v22.14.0-darwin-arm64/bin/node",
+      "runtimeArgs": ["/Users/m.saleh/Desktop/a1realestate/node_modules/.bin/next", "dev"],
+      "port": 3000
+    }
+  ]
+}
