@@ -10,8 +10,8 @@ import { Property } from '@/types/property'
 const PRICE_RANGES = [
   { label: 'Any Price', min: 0, max: Infinity },
   { label: 'Under $500K', min: 0, max: 500000 },
-  { label: '$500K – $2M', min: 500000, max: 2000000 },
-  { label: '$2M – $5M', min: 2000000, max: 5000000 },
+  { label: '$500K to $2M', min: 500000, max: 2000000 },
+  { label: '$2M to $5M', min: 2000000, max: 5000000 },
   { label: 'Over $5M', min: 5000000, max: Infinity },
 ]
 

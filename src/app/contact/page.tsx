@@ -159,7 +159,7 @@ export default function ContactPage() {
                   rows={4}
                   value={message}
                   onChange={e => setMessage(e.target.value)}
-                  placeholder="Tell us what you need — size, budget, location preference..."
+                  placeholder="Tell us what you need: size, budget, preferred location..."
                   className="w-full border border-gray-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-gold focus:border-transparent bg-white resize-none"
                 />
               </div>
@@ -232,49 +232,37 @@ export default function ContactPage() {
               <div className="flex items-start gap-3 text-sm">
                 <Clock size={16} className="text-gold mt-0.5 shrink-0" />
                 <div className="text-text-muted">
-                  <p>Mon–Fri: 8:00 AM – 6:00 PM EAT</p>
-                  <p>Sat–Sun: 9:00 AM – 4:00 PM EAT</p>
+                  <p>Mon to Fri: 8:00 AM to 6:00 PM EAT</p>
+                  <p>Sat to Sun: 9:00 AM to 4:00 PM EAT</p>
                 </div>
               </div>
             </div>
 
             {/* Map Card */}
-            <a
-              href="https://maps.google.com/?q=Dar+es+Salaam+Tanzania"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="block bg-white rounded-2xl border border-gray-100 overflow-hidden hover:shadow-md transition-shadow group"
-            >
-              <div className="relative h-44 bg-gradient-to-br from-blue-50 to-blue-100 flex items-center justify-center overflow-hidden">
-                <div className="absolute inset-0 opacity-20"
-                  style={{
-                    backgroundImage: 'linear-gradient(#93c5fd 1px, transparent 1px), linear-gradient(90deg, #93c5fd 1px, transparent 1px)',
-                    backgroundSize: '32px 32px',
-                  }}
-                />
-                <div className="absolute inset-0 flex items-center justify-center opacity-30">
-                  <div className="w-full h-0.5 bg-blue-300 absolute" style={{ top: '40%' }} />
-                  <div className="w-full h-0.5 bg-blue-300 absolute" style={{ top: '65%' }} />
-                  <div className="h-full w-0.5 bg-blue-300 absolute" style={{ left: '35%' }} />
-                  <div className="h-full w-0.5 bg-blue-300 absolute" style={{ left: '70%' }} />
-                </div>
-                <div className="relative flex flex-col items-center gap-2 z-10">
-                  <div className="w-12 h-12 bg-navy rounded-full flex items-center justify-center shadow-lg ring-4 ring-white group-hover:scale-110 transition-transform">
-                    <MapPin size={22} className="text-gold" fill="#C9A84C" />
-                  </div>
-                  <div className="bg-white px-3 py-1.5 rounded-full shadow text-xs font-semibold text-navy">
-                    Dar es Salaam, Tanzania
-                  </div>
-                </div>
+            <div className="bg-white rounded-2xl border border-gray-100 overflow-hidden">
+              <div className="px-5 py-4 flex items-center gap-2 border-b border-gray-100">
+                <MapPin size={16} className="text-gold shrink-0" />
+                <h3 className="font-bold text-navy">Find Us</h3>
               </div>
-              <div className="px-5 py-3 flex items-center justify-between">
-                <div className="flex items-center gap-2 text-sm font-semibold text-navy">
-                  <MapPin size={14} className="text-gold" />
-                  Open in Google Maps
-                </div>
-                <span className="text-xs text-text-muted group-hover:text-navy transition-colors">Opens in new tab →</span>
+              <iframe
+                src="https://maps.google.com/maps?q=Dar+es+Salaam,+Tanzania&output=embed&z=12"
+                className="w-full h-56 border-0"
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+                title="A1 Real Estate – Dar es Salaam"
+              />
+              <div className="px-5 py-3">
+                <a
+                  href="https://maps.google.com/?q=Dar+es+Salaam,+Tanzania"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 text-sm font-semibold text-navy hover:text-gold transition-colors"
+                >
+                  <MapPin size={13} className="text-gold" />
+                  Open Dar es Salaam in Google Maps
+                </a>
               </div>
-            </a>
+            </div>
           </div>
         </div>
       </div>

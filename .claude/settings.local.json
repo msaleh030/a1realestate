@@ -26,7 +26,14 @@
       "mcp__Claude_Preview__preview_start",
       "Bash(chmod +x /Users/m.saleh/Desktop/a1realestate/.claude/start-dev.sh)",
       "Bash(git init:*)",
-      "Bash(git add:*)"
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(gh auth:*)",
+      "Bash(curl -fsSL https://github.com/cli/cli/releases/download/v2.63.2/gh_2.63.2_macOS_arm64.tar.gz -o /tmp/gh.tar.gz)",
+      "Bash(unzip -q /tmp/gh.zip -d /tmp/gh-cli)",
+      "Read(//tmp/**)",
+      "Bash(GH=/tmp/gh-cli/gh_2.63.2_macOS_arm64/bin/gh)",
+      "Bash($GH auth:*)"
     ]
   }
 }
